@@ -226,6 +226,6 @@ public class MenuDisplay {
      * Display pending scheduled payments count
      */
     public static void displayPendingScheduledPayments(int pendingCount) {
-        System.out.println("\nPending scheduled payments: " + pendingCount);
+        System.out.println("\nPending scheduled payment: " + pendingCount);
     }
 }
